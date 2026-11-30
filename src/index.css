@@ -10,6 +10,20 @@ body{
   margin-bottom:20px;
 }
 
+
+
+.gallery {
+  width:auto;
+  height:auto;
+}
+
+.gallery-items {
+  display:flex;
+  gap:0px;
+  padding:0px;
+}
+
+
 .imgs {
   width:40%;
   height:auto;
