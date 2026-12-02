@@ -6,10 +6,9 @@
 
 
 body{
-  background: #edf6ff;
+  background: #dfeaff;
   margin-bottom:20px;
 }
-
 
 
 .gallery {
@@ -38,8 +37,10 @@ body{
   width:auto;
   height:auto;
   max-width:400px;
-  border-radius:2%;
+  border-radius:10px;
   margin:15px;
+  border-color: #0D1754;
+  border-width:6px;
 }
 
 .hero-section {
@@ -110,14 +111,23 @@ ul {
 
 button{
   font-family: "Afacad", sans-serif;
-  background: #0D1754;
-  margin:5px;
+  background-color: #0D1754;
+  margin:16px;
+  padding-left:4px;
+  padding-right:3px;
+  padding-top:1px;
+  padding-bottom:1.5px;
 }
 
 .page-button{
   font-family: "Afacad", sans-serif;
+  font-weight:500;
+  font-size:8pt;
+  padding:8px;
   background: #0D1754;
-  margin-left:100px;
+  margin-left:135px;
+  margin-top:20px;
+  margin-bottom:20px;
 }
 
 a{
