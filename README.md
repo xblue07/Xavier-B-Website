@@ -4,7 +4,8 @@ hey there! this is my personal portfolio, where you can learn a little bit more 
 
 enjoy reading!
 
-<img width="947" height="407" alt="Screenshot 2026-12-02 174606" src="https://github.com/user-attachments/assets/74727f57-8bb9-421a-b645-6d3c7022d770" />
+<img width="474" height="205" alt="Screenshot 2026-12-02 180627" src="https://github.com/user-attachments/assets/007d90fd-1c1b-476f-a4bd-5b42493d3c6c" />
+
 
 tools: HTML, CSS (tailwindCSS)
 
