@@ -6,8 +6,8 @@
 
 
 body{
-  background: #dfeaff;
-  margin-bottom:20px;
+  background-color: #150f1b;
+  margin-bottom:18px;
 }
 
 
@@ -37,10 +37,8 @@ body{
   width:auto;
   height:auto;
   max-width:400px;
-  border-radius:10px;
   margin:15px;
-  border-color: #0D1754;
-  border-width:6px;
+  border-radius:30px;
 }
 
 .hero-section {
@@ -58,15 +56,15 @@ h1 {
   font-family: "Dela Gothic One", sans-serif;
   font-weight: 600;
   font-style: normal;
-  font-size: 70px;
-  line-height: 70px;
-  color: #0D1754;
+  font-size:95px;
+  line-height: 85px;
+  color: #a880ff;
   margin:10px;
 }
 
 h2 {
   font-family: "Dela Gothic One", sans-serif;
-  color:#0D1754;
+  color:#a880ff;
   margin:15px;
   margin-left:115px;
   margin-right:115px;
@@ -77,7 +75,7 @@ h2 {
 p {
   font-family: "Afacad", sans-serif;
   font-size:18px;
-  color: #0D1754;
+  color: #ffffff;
   margin-left:115px;
   margin-right:115px;
 }
@@ -86,7 +84,16 @@ p {
   font-size: 20px;
   margin-bottom: 16px;
   margin-top: 16px;
-  margin-left:0px;
+  margin-left:10px;
+}
+
+.hero-h2 {
+  font-size: 21px;
+  font-weight:600;
+  color:#a880ff;
+  margin-bottom: 16px;
+  margin-top: 16px;
+  margin-left:10px;
 }
 
 .hero-left {
@@ -104,14 +111,14 @@ ul {
   list-style:square;
   font-family: "Afacad", sans-serif;
   font-size:18px;
-  color: #0D1754;
+  color: #ffffff;
   margin-left:115px;
   margin-right:115px;
 }
 
 button{
   font-family: "Afacad", sans-serif;
-  background-color: #0D1754;
+  background-color: #a880ff;
   margin:16px;
   padding-left:4px;
   padding-right:3px;
@@ -122,14 +129,17 @@ button{
 .page-button{
   font-family: "Afacad", sans-serif;
   font-weight:500;
-  font-size:8pt;
-  padding:8px;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:20px;
+  padding-right:20px;
   background: #0D1754;
-  margin-left:135px;
+  margin-left:108px;
   margin-top:20px;
   margin-bottom:20px;
 }
 
 a{
-  color: #edf6ff;
+  color: #ffffff;
+  font-size:18px;
 }
